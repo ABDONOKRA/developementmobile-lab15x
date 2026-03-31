@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Gestion Scolaire</string>
+    <string name="title_app">Gestion des Étudiants</string>
+    <string name="label_nom">Nom de l\'étudiant :</string>
+    <string name="hint_nom">Ex: ALAMI</string>
+    <string name="label_prenom">Prénom de l\'étudiant :</string>
+    <string name="hint_prenom">Ex: ALI</string>
+    <string name="btn_valider">Enregistrer l\'étudiant</string>
+    <string name="label_id">Identifiant (ID) :</string>
+    <string name="hint_id">Saisir l\'ID pour chercher/supprimer</string>
+    <string name="btn_rechercher">Rechercher</string>
+    <string name="btn_supprimer">Supprimer</string>
+</resources>
