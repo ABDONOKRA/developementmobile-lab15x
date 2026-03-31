@@ -30,7 +30,7 @@ L'objectif de ce lab était de mettre en œuvre une architecture propre séparan
 Vous trouverez ci-dessous la démonstration du fonctionnement de l'application :
 
 <!-- Note : Pour afficher la vidéo, assurez-vous qu'elle est dans le même dossier que ce fichier -->
-[Lancer la vidéo de démonstration](./demo_video.mp4)
+[Lancer la vidéo de démonstration](https://github.com/ABDONOKRA/developementmobile-lab15x/issues/1)
 
 ---
 
